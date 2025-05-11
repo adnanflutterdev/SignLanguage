@@ -1,0 +1,1 @@
+List helpingVerb = ["a", "an", "the","am", "is", "are", "was", "were", "be", "been", "do", "does", "did", "have", "has", "had","to", "at", "in", "on", "of", "for", "with","and", "but", "or", "so","will", "shall", "would", "could", "might","he", "she", "it", "they","there","it","than"];
